@@ -30,7 +30,7 @@
 
 - [x] 5.1 Apply Nord dark, Catppuccin Latte and Everforest dark with the real config; verify by screenshot that sidebar, tab bar, pane border and terminal follow each theme
 - [ ] 5.2 The user checks the look in daily use for one dark and one light theme: agent state colors, hover and selected rows, popups. Add `colors` entries to the palette mapping in `theme.js` and `design.md` only where something is hard to read
-- [ ] 5.3 After the first push, run the install command from `README.md` as written on a clean themectl config
+- [x] 5.3 After the first push, run the install command from `README.md` as written on a clean themectl config
 
 ## Workflow follow-up
 
