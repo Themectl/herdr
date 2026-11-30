@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "config_dir": {
+      "description": "The Herdr app's config folder, when it is not ~/.config/herdr-app",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
